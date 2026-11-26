@@ -42,18 +42,18 @@
     "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]"
   },
   {
-    "objectID": "pages/embedR.html#code-chunks",
-    "href": "pages/embedR.html#code-chunks",
-    "title": "Embedding R code",
-    "section": "Code chunks",
-    "text": "Code chunks\n\ntree1 &lt;- ape::read.tree(text='(((A,B),C),D);')\ntree2 &lt;- ape::read.tree(text='(((A,C),B),D);')\n\ndist &lt;- phangorn::RF.dist(tree1, tree2)\n\ndist\n\n[1] 2"
-  },
-  {
     "objectID": "pages/embedR.html#library-loading",
     "href": "pages/embedR.html#library-loading",
     "title": "Embedding R code",
     "section": "Library loading",
     "text": "Library loading\nHere we are loading the libraries used throughout this document.\n\nlibrary(ape)\nlibrary(phangorn)"
+  },
+  {
+    "objectID": "pages/embedR.html#code-chunks",
+    "href": "pages/embedR.html#code-chunks",
+    "title": "Embedding R code",
+    "section": "Code chunks",
+    "text": "Code chunks\n\ntree1 &lt;- ape::read.tree(text='(((A,B),C),D);')\ntree2 &lt;- ape::read.tree(text='(((A,C),B),D);')\n\ndist &lt;- phangorn::RF.dist(tree1, tree2)\n\ndist\n\n[1] 2"
   },
   {
     "objectID": "pages/embedR.html#cross-reference-figures",
@@ -68,6 +68,27 @@
     "title": "Embedding R code",
     "section": "Reading external datasets",
     "text": "Reading external datasets\nWe can also read in files that are provided in a relative location to this document.\n\nmy.trees &lt;- ape::read.nexus('../data/example.trees')\n\nphangorn::RF.dist(my.trees)\n\n           STATE_0 STATE_2000\nSTATE_2000      26           \nSTATE_4000      28         16"
+  },
+  {
+    "objectID": "slides/session1.html#first-slide",
+    "href": "slides/session1.html#first-slide",
+    "title": "Session 1 slides",
+    "section": "First slide",
+    "text": "First slide\n\nThis is a demo of qmd slides\nThese live on the website, no pdfs required\n\n\nSpeaker notes (press S) Can we added, but not really my thing."
+  },
+  {
+    "objectID": "slides/session1.html#code-works-too",
+    "href": "slides/session1.html#code-works-too",
+    "title": "Session 1 slides",
+    "section": "Code works too",
+    "text": "Code works too"
+  },
+  {
+    "objectID": "slides/session1.html#example-qmd-talk",
+    "href": "slides/session1.html#example-qmd-talk",
+    "title": "Session 1 slides",
+    "section": "Example qmd talk",
+    "text": "Example qmd talk\nFor a full example, check out my talk on reproducible computation.\n\nView slides\nSource code"
   },
   {
     "objectID": "index.html",
@@ -131,26 +152,5 @@
     "title": "Session 1 Title",
     "section": "",
     "text": "Date:\n[Day of week], [Month] [Day], [Year]\nTime:\n[Start time]–[End time] ([morning/afternoon/evening] session)\nLocation:\n[Venue or virtual platform]\nInstructor:\n[Instructor Name]\nPrerequisites:\n[List of prerequisite knowledge or skills, if any]\nSoftware:\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]\n\n\nCourse materials can be found here.\nOpen slides"
-  },
-  {
-    "objectID": "slides/session1.html#first-slide",
-    "href": "slides/session1.html#first-slide",
-    "title": "Session 1 slides",
-    "section": "First slide",
-    "text": "First slide\n\nThis is a demo of qmd slides\nThese live on the website, no pdfs required\n\n\nSpeaker notes (press S) Can we added, but not really my thing."
-  },
-  {
-    "objectID": "slides/session1.html#code-works-too",
-    "href": "slides/session1.html#code-works-too",
-    "title": "Session 1 slides",
-    "section": "Code works too",
-    "text": "Code works too"
-  },
-  {
-    "objectID": "slides/session1.html#example-qmd-talk",
-    "href": "slides/session1.html#example-qmd-talk",
-    "title": "Session 1 slides",
-    "section": "Example qmd talk",
-    "text": "Example qmd talk\nFor a full example, check out my talk on reproducible computation.\n\nView slides\nSource code"
   }
 ]

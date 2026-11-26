@@ -1,34 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>example.com/pages/embedPDF.html</loc>
-    <lastmod>2025-09-02T16:17:57.651Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/pages/session2.html</loc>
-    <lastmod>2025-08-22T18:34:33.580Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/pages/embedR.html</loc>
-    <lastmod>2025-09-02T15:11:27.742Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/index.html</loc>
-    <lastmod>2025-09-02T16:23:46.070Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/about.html</loc>
-    <lastmod>2025-08-22T17:43:32.084Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/pages/embedPython.html</loc>
-    <lastmod>2025-09-02T15:42:18.392Z</lastmod>
-  </url>
-  <url>
-    <loc>example.com/pages/session1.html</loc>
-    <lastmod>2025-09-02T16:17:10.107Z</lastmod>
-  </url>
-  <url>
     <loc>https://lars-b.github.io/workshop-template/pages/embedPDF.html</loc>
     <lastmod>2026-11-26T18:06:16.015Z</lastmod>
   </url>
@@ -37,12 +9,12 @@
     <lastmod>2026-11-26T18:21:01.000Z</lastmod>
   </url>
   <url>
-    <loc>https://lars-b.github.io/workshop-template/pages/embedPython.html</loc>
-    <lastmod>2026-11-26T18:05:00.746Z</lastmod>
+    <loc>https://lars-b.github.io/workshop-template/pages/embedR.html</loc>
+    <lastmod>2026-11-26T18:09:13.597Z</lastmod>
   </url>
   <url>
-    <loc>https://lars-b.github.io/workshop-template/pages/session1.html</loc>
-    <lastmod>2026-11-26T18:50:14.978Z</lastmod>
+    <loc>https://lars-b.github.io/workshop-template/slides/session1.html</loc>
+    <lastmod>2026-11-26T18:47:05.030Z</lastmod>
   </url>
   <url>
     <loc>https://lars-b.github.io/workshop-template/index.html</loc>
@@ -53,11 +25,11 @@
     <lastmod>2026-11-26T18:23:03.109Z</lastmod>
   </url>
   <url>
-    <loc>https://lars-b.github.io/workshop-template/pages/embedR.html</loc>
-    <lastmod>2026-11-26T18:09:13.597Z</lastmod>
+    <loc>https://lars-b.github.io/workshop-template/pages/embedPython.html</loc>
+    <lastmod>2026-11-26T18:05:00.746Z</lastmod>
   </url>
   <url>
-    <loc>https://lars-b.github.io/workshop-template/slides/session1.html</loc>
-    <lastmod>2026-11-26T18:47:05.030Z</lastmod>
+    <loc>https://lars-b.github.io/workshop-template/pages/session1.html</loc>
+    <lastmod>2026-11-26T18:50:14.978Z</lastmod>
   </url>
 </urlset>
