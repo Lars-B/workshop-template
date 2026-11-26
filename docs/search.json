@@ -130,6 +130,27 @@
     "href": "pages/session1.html",
     "title": "Session 1 Title",
     "section": "",
-    "text": "Date:\n[Day of week], [Month] [Day], [Year]\nTime:\n[Start time]–[End time] ([morning/afternoon/evening] session)\nLocation:\n[Venue or virtual platform]\nInstructor:\n[Instructor Name]\nPrerequisites:\n[List of prerequisite knowledge or skills, if any]\nSoftware:\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]\n\n\nCourse materials can be found here."
+    "text": "Date:\n[Day of week], [Month] [Day], [Year]\nTime:\n[Start time]–[End time] ([morning/afternoon/evening] session)\nLocation:\n[Venue or virtual platform]\nInstructor:\n[Instructor Name]\nPrerequisites:\n[List of prerequisite knowledge or skills, if any]\nSoftware:\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]\n\n\nCourse materials can be found here.\nOpen slides"
+  },
+  {
+    "objectID": "slides/session1.html#first-slide",
+    "href": "slides/session1.html#first-slide",
+    "title": "Session 1 slides",
+    "section": "First slide",
+    "text": "First slide\n\nThis is a demo of qmd slides\nThese live on the website, no pdfs required\n\n\nSpeaker notes (press S) Can we added, but not really my thing."
+  },
+  {
+    "objectID": "slides/session1.html#code-works-too",
+    "href": "slides/session1.html#code-works-too",
+    "title": "Session 1 slides",
+    "section": "Code works too",
+    "text": "Code works too"
+  },
+  {
+    "objectID": "slides/session1.html#example-qmd-talk",
+    "href": "slides/session1.html#example-qmd-talk",
+    "title": "Session 1 slides",
+    "section": "Example qmd talk",
+    "text": "Example qmd talk\nFor a full example, check out my talk on reproducible computation.\n\nView slides\nSource code"
   }
 ]

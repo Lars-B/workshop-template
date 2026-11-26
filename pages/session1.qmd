@@ -32,3 +32,5 @@ Participants should install [Software/Tool] beforehand, or ensure they have acce
 <br>
 
 Course materials can be found [here](https://example.com/session1-materials).
+
+[Open slides](../slides/session1.html)
