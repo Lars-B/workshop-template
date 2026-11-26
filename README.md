@@ -18,7 +18,7 @@ To get icons from [font-awesome](https://fontawesome.com/), for example the R-pr
 we are using the [fontawesome](https://github.com/quarto-ext/fontawesome) extension.
 It has to be installed seperately:
 
-```{bash}
+```bash
 quarto add quarto-ext/fontawesome
 ```
 

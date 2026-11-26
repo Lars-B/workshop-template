@@ -5,8 +5,8 @@ project:
 website:
   title: "Template Workshop"
   favicon: img/favicon.ico
-  repo-url: https://github.com/Lars-B/
-  site-url: example.com
+  repo-url: https://github.com/Lars-B/workshop-template
+  site-url: https://lars-b.github.io/workshop-template
   navbar:
     logo: img/coffee_can.png
     title: false
@@ -35,8 +35,12 @@ website:
         href: https://github.com/Lars-B/
         target: _blank
         aria-label: GitHub organization
+  page-footer:
+    center: "&copy; 2026 Lars Berling - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
     css: css/styles.css

@@ -1,1 +1,1 @@
-Sitemap: example.com/sitemap.xml
+Sitemap: https://lars-b.github.io/workshop-template/sitemap.xml

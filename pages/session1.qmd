@@ -1,8 +1,8 @@
 ---
 title: Session 1 Title
 description: |
-  <br>A short description of this session.  
-  Example: This session will introduce participants to [topic/skill] and provide hands-on practice with [tools/approaches].  
+  <br>A short description of this session.
+  Example: This session will introduce participants to [topic/skill] and provide hands-on practice with [tools/approaches].
 title-block-banner: true
 ---
 
@@ -24,7 +24,7 @@ title-block-banner: true
 [List of prerequisite knowledge or skills, if any]
 
 **Software:** \
-[List software requirements here. For example:  
+[List software requirements here. For example:
 Participants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]
 
 :::

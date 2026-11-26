@@ -7,10 +7,10 @@ title-block-banner: true
 
 ## Session Details
 
-- **Date:** [Day of week], [Month] [Day], [Year]  
-- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)  
-- **Location:** [Venue or virtual platform]  
-- **Instructor:** [Instructor Name]  
+- **Date:** [Day of week], [Month] [Day], [Year]
+- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)
+- **Location:** [Venue or virtual platform]
+- **Instructor:** [Instructor Name]
 
 ---
 
@@ -18,23 +18,6 @@ title-block-banner: true
 
 The quarto markdown `.qmd` is essentially a successor to RMarkdown,
 mostly backward compatible and following similar syntax.
-
-## Code chunks
-
-```{r}
-#| warning: false
-#| code-fold: false
-
-library(ape)
-library(phangorn)
-
-tree1 <- ape::read.tree(text='(((A,B),C),D);')
-tree2 <- ape::read.tree(text='(((A,C),B),D);')
-
-dist <- phangorn::RF.dist(tree1, tree2)
-
-dist
-```
 
 ## Library loading
 
@@ -45,6 +28,20 @@ Here we are loading the libraries used throughout this document.
 
 library(ape)
 library(phangorn)
+```
+
+## Code chunks
+
+```{r}
+#| warning: false
+#| code-fold: false
+
+tree1 <- ape::read.tree(text='(((A,B),C),D);')
+tree2 <- ape::read.tree(text='(((A,C),B),D);')
+
+dist <- phangorn::RF.dist(tree1, tree2)
+
+dist
 ```
 
 ## Cross reference figures

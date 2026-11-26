@@ -7,10 +7,10 @@ title-block-banner: true
 
 ## Session Details
 
-- **Date:** [Day of week], [Month] [Day], [Year]  
-- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)  
-- **Location:** [Venue or virtual platform]  
-- **Instructor:** [Instructor Name]  
+- **Date:** [Day of week], [Month] [Day], [Year]
+- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)
+- **Location:** [Venue or virtual platform]
+- **Instructor:** [Instructor Name]
 
 ---
 
@@ -18,10 +18,9 @@ title-block-banner: true
 [List any prerequisite skills/knowledge here, or write “None required.”]
 
 ### Software Requirements
-[List software requirements here. For example:  
+[List software requirements here. For example:
 Participants should install [Software/Tool] beforehand, or ensure they have access to a browser with [requirement].]
 
 ---
 
 <span class="bi bi-journal session-icon"></span> **Course materials:** [Link](https://example.com/session2-materials)
-

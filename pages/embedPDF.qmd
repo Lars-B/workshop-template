@@ -1,5 +1,5 @@
 ---
-title: Session 2 Title
+title: Embed PDF
 description: |
   <br>Here we will cover how to deal with PDFs, displaying them, opening them or linking to them for download.
 title-block-banner: true
@@ -7,10 +7,10 @@ title-block-banner: true
 
 ## Session Details
 
-- **Date:** [Day of week], [Month] [Day], [Year]  
-- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)  
-- **Location:** [Venue or virtual platform]  
-- **Instructor:** [Instructor Name]  
+- **Date:** [Day of week], [Month] [Day], [Year]
+- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)
+- **Location:** [Venue or virtual platform]
+- **Instructor:** [Instructor Name]
 
 ---
 

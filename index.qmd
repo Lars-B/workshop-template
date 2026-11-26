@@ -1,8 +1,8 @@
 ---
 title: Workshop / Summer School Name
 description: |
-  <br>This in-person workshop is offered by [Your Institution](https://example.com) and hosted by [Hosting Department / Lab](https://example.com).  
-  Open to all participants from [target audience].  
+  <br>This in-person workshop is offered by [Your Institution](https://example.com) and hosted by [Hosting Department / Lab](https://example.com).
+  Open to all participants from [target audience].
 
   <center>[Register](https://example.com/register){.btn .btn-outline-primary}</center>
 
@@ -11,13 +11,11 @@ title-block-banner: true
 anchor-sections: false
 ---
 
-Each day will have morning and afternoon sessions. Participants should bring their own laptops for hands-on exercises.  
+Each day will have morning and afternoon sessions. Participants should bring their own laptops for hands-on exercises.
 For specific requirements, see the individual session pages.<br><br>
 
 
 <!-- ================= Day 1 ================= -->
-:::{layout="[[12]]"}
-
 :::{.date}
 Monday<br>[Date]
 :::
@@ -34,11 +32,8 @@ Short description
 :::
 :::
 :::
-:::
 
 <!-- ================= Day 2 ================= -->
-:::{layout="[[12]]"}
-
 :::{.date}
 Tuesday<br>[Date]
 :::
@@ -47,7 +42,7 @@ Tuesday<br>[Date]
 
 :::{.card .mb-3}
 :::{.card-body}
-[Session 3 Title](pages/session2.qmd){.card-title .stretched-link}
+[Session 2 Title](pages/session2.qmd){.card-title .stretched-link}
 
 :::{.text-muted}
 Short description
@@ -66,13 +61,10 @@ Display and embed PDFs
 :::
 
 :::
-:::
 
 <!-- ================= Day 3 ================= -->
-:::{layout="[[12]]"}
-
 :::{.date}
-Tuesday<br>[Date]
+Wednesday<br>[Date]
 :::
 
 :::{layout="[[6,4]]"}
@@ -97,7 +89,6 @@ Same as R but with Python
 :::
 :::
 
-:::
 :::
 
 <!--

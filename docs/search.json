@@ -2,51 +2,51 @@
   {
     "objectID": "pages/embedPDF.html",
     "href": "pages/embedPDF.html",
-    "title": "Session 2 Title",
+    "title": "Embed PDF",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]\n\n\n\n\nDownload PDF\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nFirefox users: Opening PDFs in a new tab depends on your browser setting: Settings → Applications → Portable Document Format (PDF) → Open in Firefox\n\n\nOpen slides\n\n\n\nEmbedding a PDF with html code:\n\n\n\n Course materials: Link"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]\n\n\n\n\nDownload PDF\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nFirefox users: Opening PDFs in a new tab depends on your browser setting: Settings → Applications → Portable Document Format (PDF) → Open in Firefox\n\n\nOpen slides\n\n\n\nEmbedding a PDF with html code:\n\n\n\n Course materials: Link"
   },
   {
     "objectID": "pages/embedPDF.html#session-details",
     "href": "pages/embedPDF.html#session-details",
-    "title": "Session 2 Title",
+    "title": "Embed PDF",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]\n\n\n\n\nDownload PDF\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nFirefox users: Opening PDFs in a new tab depends on your browser setting: Settings → Applications → Portable Document Format (PDF) → Open in Firefox\n\n\nOpen slides\n\n\n\nEmbedding a PDF with html code:\n\n\n\n Course materials: Link"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]\n\n\n\n\nDownload PDF\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nFirefox users: Opening PDFs in a new tab depends on your browser setting: Settings → Applications → Portable Document Format (PDF) → Open in Firefox\n\n\nOpen slides\n\n\n\nEmbedding a PDF with html code:\n\n\n\n Course materials: Link"
   },
   {
     "objectID": "pages/session2.html",
     "href": "pages/session2.html",
     "title": "Session 2 Title",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]\n\n\n\n\n[List any prerequisite skills/knowledge here, or write “None required.”]\n\n\n\n[List software requirements here. For example:\nParticipants should install [Software/Tool] beforehand, or ensure they have access to a browser with [requirement].]\n\n Course materials: Link"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]\n\n\n\n\n[List any prerequisite skills/knowledge here, or write “None required.”]\n\n\n\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a browser with [requirement].]\n\n Course materials: Link"
   },
   {
     "objectID": "pages/session2.html#session-details",
     "href": "pages/session2.html#session-details",
     "title": "Session 2 Title",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]\n\n\n\n\n[List any prerequisite skills/knowledge here, or write “None required.”]\n\n\n\n[List software requirements here. For example:\nParticipants should install [Software/Tool] beforehand, or ensure they have access to a browser with [requirement].]\n\n Course materials: Link"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]\n\n\n\n\n[List any prerequisite skills/knowledge here, or write “None required.”]\n\n\n\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a browser with [requirement].]\n\n Course materials: Link"
   },
   {
     "objectID": "pages/embedR.html",
     "href": "pages/embedR.html",
     "title": "Embedding R code",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]"
   },
   {
     "objectID": "pages/embedR.html#session-details",
     "href": "pages/embedR.html#session-details",
     "title": "Embedding R code",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]"
   },
   {
     "objectID": "pages/embedR.html#code-chunks",
     "href": "pages/embedR.html#code-chunks",
     "title": "Embedding R code",
     "section": "Code chunks",
-    "text": "Code chunks\n\nlibrary(ape)\nlibrary(phangorn)\n\ntree1 &lt;- ape::read.tree(text='(((A,B),C),D);')\ntree2 &lt;- ape::read.tree(text='(((A,C),B),D);')\n\ndist &lt;- phangorn::RF.dist(tree1, tree2)\n\ndist\n\n[1] 2"
+    "text": "Code chunks\n\ntree1 &lt;- ape::read.tree(text='(((A,B),C),D);')\ntree2 &lt;- ape::read.tree(text='(((A,C),B),D);')\n\ndist &lt;- phangorn::RF.dist(tree1, tree2)\n\ndist\n\n[1] 2"
   },
   {
     "objectID": "pages/embedR.html#library-loading",
@@ -74,35 +74,35 @@
     "href": "index.html",
     "title": "Workshop / Summer School Name",
     "section": "",
-    "text": "Each day will have morning and afternoon sessions. Participants should bring their own laptops for hands-on exercises.\nFor specific requirements, see the individual session pages.\n\n\n\nMonday[Date]\n\n\n\n\n\nSession 1 Title\n\nShort description\n\n\n\n\n\n\n\n\n\nTuesday[Date]\n\n\n\n\n\nSession 3 Title\n\nShort description\n\n\n\n\n\nEmbedding PDFs\n\nDisplay and embed PDFs\n\n\n\n\n\n\n\n\n\nTuesday[Date]\n\n\n\n\n\nEmbedding R code\n\nThis is about embedding R code\n\n\n\n\n\nEmbedding Python code\n\nSame as R but with Python\n\n\n\n\n\n\n\n \n\n\nHosted by:"
+    "text": "Each day will have morning and afternoon sessions. Participants should bring their own laptops for hands-on exercises. For specific requirements, see the individual session pages.\n\n\nMonday[Date]\n\n\n\n\n\nSession 1 Title\n\nShort description\n\n\n\n\n\n\n\nTuesday[Date]\n\n\n\n\n\nSession 2 Title\n\nShort description\n\n\n\n\n\nEmbedding PDFs\n\nDisplay and embed PDFs\n\n\n\n\n\n\n\nWednesday[Date]\n\n\n\n\n\nEmbedding R code\n\nThis is about embedding R code\n\n\n\n\n\nEmbedding Python code\n\nSame as R but with Python\n\n\n\n\n\n\n \n\n\nHosted by:"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About This Workshop",
     "section": "",
-    "text": "This workshop is organized by Your Institution and hosted by the Workshop Host Department.\nIt is open to participants from [audience description, e.g. graduate students, faculty, researchers]."
+    "text": "This workshop is organized by Your Institution and hosted by the Workshop Host Department. It is open to participants from [audience description, e.g. graduate students, faculty, researchers]."
   },
   {
     "objectID": "about.html#instructors",
     "href": "about.html#instructors",
     "title": "About This Workshop",
     "section": "Instructors",
-    "text": "Instructors\n\n\n\n\n\n\nInstructor One\nShort bio paragraph: background, expertise, and current role.\nOptional links: Personal Website, GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\nInstructor Two\nShort bio paragraph: background, teaching areas, and research focus.\nOptional links: Personal Website."
+    "text": "Instructors\n\n\n\n\n\n\nInstructor One Short bio paragraph: background, expertise, and current role. Optional links: Personal Website, GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\nInstructor Two Short bio paragraph: background, teaching areas, and research focus. Optional links: Personal Website."
   },
   {
     "objectID": "pages/embedPython.html",
     "href": "pages/embedPython.html",
     "title": "Embedding Python code",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]"
   },
   {
     "objectID": "pages/embedPython.html#session-details",
     "href": "pages/embedPython.html#session-details",
     "title": "Embedding Python code",
     "section": "",
-    "text": "Date: [Day of week], [Month] [Day], [Year]\n\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\n\nLocation: [Venue or virtual platform]\n\nInstructor: [Instructor Name]"
+    "text": "Date: [Day of week], [Month] [Day], [Year]\nTime: [Start time]–[End time] ([morning/afternoon/evening] session)\nLocation: [Venue or virtual platform]\nInstructor: [Instructor Name]"
   },
   {
     "objectID": "pages/embedPython.html#loading-packages",
@@ -130,6 +130,6 @@
     "href": "pages/session1.html",
     "title": "Session 1 Title",
     "section": "",
-    "text": "Date:\n[Day of week], [Month] [Day], [Year]\nTime:\n[Start time]–[End time] ([morning/afternoon/evening] session)\nLocation:\n[Venue or virtual platform]\nInstructor:\n[Instructor Name]\nPrerequisites:\n[List of prerequisite knowledge or skills, if any]\nSoftware:\n[List software requirements here. For example:\nParticipants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]\n\n\nCourse materials can be found here."
+    "text": "Date:\n[Day of week], [Month] [Day], [Year]\nTime:\n[Start time]–[End time] ([morning/afternoon/evening] session)\nLocation:\n[Venue or virtual platform]\nInstructor:\n[Instructor Name]\nPrerequisites:\n[List of prerequisite knowledge or skills, if any]\nSoftware:\n[List software requirements here. For example: Participants should install [Software/Tool] beforehand, or ensure they have access to a web browser with [requirement].]\n\n\nCourse materials can be found here."
   }
 ]

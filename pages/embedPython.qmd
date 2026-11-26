@@ -7,10 +7,10 @@ title-block-banner: true
 
 ## Session Details
 
-- **Date:** [Day of week], [Month] [Day], [Year]  
-- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)  
-- **Location:** [Venue or virtual platform]  
-- **Instructor:** [Instructor Name]  
+- **Date:** [Day of week], [Month] [Day], [Year]
+- **Time:** [Start time]–[End time] ([morning/afternoon/evening] session)
+- **Location:** [Venue or virtual platform]
+- **Instructor:** [Instructor Name]
 
 ---
 
